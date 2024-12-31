@@ -7,5 +7,8 @@ I started off by taking a look at [FSLS2.5](https://deltastyles.com/skins/87-ful
 Some things I tried to address: 
 
 * the bottom two corners of the screen are an easy spot for your palm to accidentally touch so there should not be any buttons placed down there. 
-* Quick Load should be somewhere that is not going to accidentally get hit 
+* Quick Load should be somewhere that is not going to accidentally get hit (you will lose progress)
+* the bottom screen on nintendo ds is a touchscreen and because of that is not the best candidate for the bottom right corner
+* the dpad is used way more frequently for navigation than the letter keys (xyab) so I prioritized making sure that was ergonomically sound before other keys
+
 .... to be continued
